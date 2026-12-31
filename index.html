@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SISTEM PENGAJUAN FASILITAS SEKOLAH — MAN 2 LAMONGAN</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+  <!-- NAVBAR PUBLIK -->
+  <nav class="navbar navbar-expand-lg navbar-transparan">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#beranda" onclick="event.preventDefault(); navigateTo('beranda');">
+        <img
+          src="img/logo-man2.png"
+          alt="Logo MAN 2 Lamongan"
+          class="logo-resmi navbar-logo"
+          onerror="this.style.display='none';"
+        />
+        <div class="lh-1">
+          <span class="brand-title d-block">MAN 2 LAMONGAN</span>
+          <span class="brand-sub">Layanan Sarpras Sekolah</span>
+        </div>
+      </a>
+
+      <button
+        class="navbar-toggler border-0"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarNav"
+        aria-controls="navbarNav"
+        aria-expanded="false"
+        aria-label="Buka atau tutup navigasi"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-1 gap-lg-2" id="publicNavItems">
+          <li class="nav-item">
+            <a class="nav-link active" href="#beranda" data-page="beranda" onclick="event.preventDefault(); navigateTo('beranda');">
+              Beranda
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#pengajuan" data-page="pengajuan" onclick="event.preventDefault(); navigateTo('pengajuan');">
+              Ajukan Fasilitas
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#cek-status" data-page="cek-status" onclick="event.preventDefault(); navigateTo('cek-status');">
+              Cek Status
+            </a>
+          </li>
+          <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+            <a class="btn btn-login-transparan btn-sm rounded-pill px-3 py-2" href="login.html">
+              <i class="bi bi-shield-lock me-1"></i>Login Admin
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- KONTEN UTAMA -->
+  <main class="flex-grow-1">
+
+    <!-- ================= HALAMAN BERANDA ================= -->
+    <div id="page-beranda" class="page-view">
+      <!-- HERO SECTION -->
+      <section class="hero-transparan d-flex flex-column justify-content-between text-center">
+        <div class="container my-auto pt-4 pb-3">
+          <div class="mb-3">
+            <span class="pill-info-top d-inline-block">
+              <i class="bi bi-building me-1"></i>PORTAL RESMI SARPRAS MAN 2 LAMONGAN
+            </span>
+          </div>
+          <h1 class="hero-judul mb-3">
+            Sistem Pengajuan<br />Fasilitas Sekolah
+          </h1>
+          <p class="hero-desk mx-auto mb-4">
+            Sampaikan kebutuhan perbaikan, pengadaan baru, atau penggantian sarana dan prasarana kelas secara cepat, transparan, dan terpantau.
+          </p>
+          <div class="d-flex flex-wrap justify-content-center gap-2 gap-md-3 mb-4">
+            <button type="button" class="btn btn-aksi-hijau rounded-pill px-4 py-2" onclick="navigateTo('pengajuan')">
+              <i class="bi bi-plus-circle-fill me-2"></i>Buat Pengajuan
+            </button>
+            <button type="button" class="btn btn-aksi-biru rounded-pill px-4 py-2" onclick="navigateTo('cek-status')">
+              <i class="bi bi-search me-2"></i>Cek Status Pengajuan
+            </button>
+          </div>
+
+          <div class="row g-2 justify-content-center mx-auto" style="max-width: 780px;">
+            <div class="col-6 col-md-3">
+              <div class="pill-bawah"><i class="bi bi-lightning-charge-fill text-warning"></i><span>Proses Cepat</span></div>
+            </div>
+            <div class="col-6 col-md-3">
+              <div class="pill-bawah"><i class="bi bi-shield-check text-info"></i><span>Transparan</span></div>
+            </div>
+            <div class="col-6 col-md-3">
+              <div class="pill-bawah"><i class="bi bi-upc-scan text-success"></i><span>Kode Unik</span></div>
+            </div>
+            <div class="col-6 col-md-3">
+              <div class="pill-bawah"><i class="bi bi-phone-fill text-light"></i><span>Akses Mudah</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ALUR PENGAJUAN -->
+      <section class="bg-bagian-lain dengan-foto">
+        <div class="container">
+          <div class="text-center mb-5">
+            <span class="badge bg-success-subtle text-success rounded-pill px-3 py-2 mb-2 fw-bold">ALUR LAYANAN</span>
+            <h2 class="fw-bold text-dark">Cara Mengajukan Fasilitas</h2>
+            <p class="text-muted mx-auto" style="max-width: 600px;">Ikuti 4 langkah mudah berikut agar laporan atau usulan fasilitas segera ditindaklanjuti oleh tim sarpras.</p>
+          </div>
+
+          <div class="row alur-grid g-2 g-md-4">
+            <div class="col-6 col-md-6 col-lg-3">
+              <div class="card card-modern p-4 h-100">
+                <div class="step-badge mb-3">1</div>
+                <h5 class="fw-bold">Isi Formulir</h5>
+                <p class="text-muted small mb-0">Lengkapi data diri, jenis pengajuan, lokasi, deskripsi masalah, dan lampirkan foto bila perlu.</p>
+              </div>
+            </div>
+            <div class="col-6 col-md-6 col-lg-3">
+              <div class="card card-modern p-4 h-100">
+                <div class="step-badge mb-3">2</div>
+                <h5 class="fw-bold">Terima Kode</h5>
+                <p class="text-muted small mb-0">Simpan kode unik pengajuan (contoh: M2L-2026-XXXXX) yang muncul setelah pengiriman.</p>
+              </div>
+            </div>
+            <div class="col-6 col-md-6 col-lg-3">
+              <div class="card card-modern p-4 h-100">
+                <div class="step-badge mb-3">3</div>
+                <h5 class="fw-bold">Verifikasi Admin</h5>
+                <p class="text-muted small mb-0">Tim sarpras meninjau pengajuan dan memperbarui status beserta keterangan tindak lanjut.</p>
+              </div>
+            </div>
+            <div class="col-6 col-md-6 col-lg-3">
+              <div class="card card-modern p-4 h-100">
+                <div class="step-badge mb-3">4</div>
+                <h5 class="fw-bold">Pantau Status</h5>
+                <p class="text-muted small mb-0">Gunakan menu Cek Status untuk melihat riwayat perubahan hingga pengajuan selesai.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TRANSPARANSI & KONTAK -->
+      <section class="bg-bagian-lain foto-bawah">
+        <div class="container">
+          <div class="row g-4 align-items-stretch">
+            <div class="col-lg-7">
+              <div class="card card-modern card-transparansi-modern p-4 p-md-5 h-100 d-flex flex-column">
+                <h3 class="fw-bold mb-3"><i class="bi bi-eye-fill me-2 text-warning"></i>Komitmen Transparansi</h3>
+                <p class="mb-4 opacity-90">
+                  Setiap pengajuan dari siswa MAN 2 Lamongan dicatat secara sistematis, memiliki riwayat status yang jelas, dan alasan tertulis apabila pengajuan belum dapat disetujui.
+                </p>
+                <div class="mt-auto">
+                  <button type="button" class="btn btn-warning fw-bold rounded-pill px-4" onclick="navigateTo('pengajuan')">
+                    Ajukan Sekarang <i class="bi bi-arrow-right ms-1"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-5">
+              <div class="card card-modern p-4 p-md-5 h-100">
+                <h5 class="fw-bold text-success mb-3"><i class="bi bi-info-circle-fill me-2"></i>Informasi Layanan</h5>
+                <ul class="list-unstyled text-muted small mb-0 d-grid gap-3">
+                  <li class="d-flex gap-2">
+                    <i class="bi bi-geo-alt-fill text-success fs-5"></i>
+                    <div><strong class="text-dark d-block">Alamat</strong>Jl. Bulaksari No.2 Nomor No.269, Sogo, Kec. Babat, Kabupaten Lamongan, Jawa Timur 6227</div>
+                  </li>
+                  <li class="d-flex gap-2">
+                    <i class="bi bi-clock-fill text-success fs-5"></i>
+                    <div><strong class="text-dark d-block">Jam Operasional Sarpras</strong>Senin – Sabtu, 07.00 – 15.00 WIB</div>
+                  </li>
+                  <li class="d-flex gap-2">
+                    <i class="bi bi-envelope-fill text-success fs-5"></i>
+                    <div><strong class="text-dark d-block">Unit Pengelola</strong>Tim Sarana &amp; Prasarana MAN 2 Lamongan</div>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ================= HALAMAN FORM PENGAJUAN ================= -->
+    <div id="page-pengajuan" class="page-view d-none">
+      <section class="bg-bagian-lain dengan-foto" style="padding-top: 100px; min-height: 85vh;">
+        <div class="container" style="max-width: 820px;">
+          <div class="text-center mb-4">
+            <h2 class="fw-bold text-success">Formulir Pengajuan Fasilitas</h2>
+            <p class="text-muted small">Isi data dengan lengkap dan benar agar tim sarpras mudah memproses pengajuan Anda.</p>
+          </div>
+
+          <div id="pengajuanAlertBox"></div>
+          <div id="pengajuanSuccessBox" class="d-none"></div>
+
+          <div class="card card-modern p-4 p-md-5" id="formPengajuanCard">
+            <form id="formPengajuan" novalidate>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="namaLengkap" class="form-label fw-semibold">Nama Lengkap Siswa <span class="text-danger">*</span></label>
+                  <input type="text" id="namaLengkap" class="form-control" placeholder="Contoh: Ahmad Fauzi" required />
+                  <div class="invalid-feedback">Nama lengkap wajib diisi.</div>
+                </div>
+                <div class="col-md-3">
+                  <label for="kelasSiswa" class="form-label fw-semibold">Kelas <span class="text-danger">*</span></label>
+                  <input type="text" id="kelasSiswa" class="form-control" placeholder="Contoh: XI IPA 1" required />
+                  <div class="invalid-feedback">Kelas wajib diisi.</div>
+                </div>
+                <div class="col-md-3">
+                  <label for="nisSiswa" class="form-label fw-semibold">NIS <span class="text-danger">*</span></label>
+                  <input type="text" id="nisSiswa" class="form-control" inputmode="numeric" placeholder="Angka 4-20 digit" required />
+                  <div class="invalid-feedback">NIS harus berupa angka 4-20 digit.</div>
+                </div>
+
+                <div class="col-md-6">
+                  <label for="jenisPengajuan" class="form-label fw-semibold">Jenis Pengajuan <span class="text-danger">*</span></label>
+                  <select id="jenisPengajuan" class="form-select" required>
+                    <option value="">-- Pilih Jenis --</option>
+                    <option value="Perbaikan fasilitas">Perbaikan fasilitas</option>
+                    <option value="Pengadaan fasilitas baru">Pengadaan fasilitas baru</option>
+                    <option value="Penggantian fasilitas">Penggantian fasilitas</option>
+                    <option value="Lainnya">Lainnya</option>
+                  </select>
+                  <div class="invalid-feedback">Pilih jenis pengajuan.</div>
+                </div>
+                <div class="col-md-6">
+                  <label for="namaFasilitas" class="form-label fw-semibold">Nama Fasilitas <span class="text-danger">*</span></label>
+                  <input type="text" id="namaFasilitas" class="form-control" placeholder="Contoh: LCD Proyektor / Kipas Angin" required />
+                  <div class="invalid-feedback">Nama fasilitas wajib diisi.</div>
+                </div>
+
+                <div class="col-12">
+                  <label for="lokasiFasilitas" class="form-label fw-semibold">Lokasi Fasilitas <span class="text-danger">*</span></label>
+                  <input type="text" id="lokasiFasilitas" class="form-control" placeholder="Contoh: Ruang Kelas XI IPA 1 / Lab Komputer" required />
+                  <div class="invalid-feedback">Lokasi fasilitas wajib diisi.</div>
+                </div>
+
+                <div class="col-12">
+                  <label for="deskripsiMasalah" class="form-label fw-semibold">Deskripsi Masalah / Alasan Pengajuan <span class="text-danger">*</span></label>
+                  <textarea id="deskripsiMasalah" class="form-control" rows="4" placeholder="Jelaskan kondisi fasilitas atau alasan kebutuhan secara detail..." required></textarea>
+                  <div class="invalid-feedback">Deskripsi wajib diisi.</div>
+                </div>
+
+                <div class="col-12">
+                  <label for="fotoFasilitas" class="form-label fw-semibold">Foto Fasilitas <small class="text-muted">(Opsional — JPG, PNG, WEBP, maks. 5 MB)</small></label>
+                  <input type="file" id="fotoFasilitas" class="form-control" accept="image/jpeg,image/png,image/webp" />
+                  <div id="fotoPreviewWrapper" class="mt-3 d-none">
+                    <span class="small text-muted d-block mb-1">Pratinjau Foto:</span>
+                    <img id="fotoPreviewImg" src="" alt="Pratinjau Foto Fasilitas" class="img-thumbnail" style="max-height: 220px;" />
+                  </div>
+                </div>
+
+                <div class="col-12 pt-2 d-flex flex-wrap gap-2 justify-content-end">
+                  <button type="button" class="btn btn-outline-secondary rounded-pill px-4" onclick="navigateTo('beranda')">Kembali</button>
+                  <button type="submit" id="btnKirimPengajuan" class="btn btn-green rounded-pill px-4 py-2">
+                    <i class="bi bi-send-fill me-2"></i>Kirim Pengajuan
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ================= HALAMAN CEK STATUS ================= -->
+    <div id="page-cek-status" class="page-view d-none">
+      <section class="bg-bagian-lain foto-bawah" style="padding-top: 100px; min-height: 85vh;">
+        <div class="container" style="max-width: 820px;">
+          <div class="text-center mb-4">
+            <h2 class="fw-bold text-success">Cek Status Pengajuan</h2>
+            <p class="text-muted small">Masukkan kode pengajuan unik Anda (contoh: <strong>M2L-2026-84920</strong>).</p>
+          </div>
+
+          <div class="card card-modern p-4 mb-4">
+            <form id="formCekStatus" class="row g-2 align-items-end">
+              <div class="col-md-9">
+                <label for="inputKodeCek" class="form-label fw-semibold">Kode Pengajuan</label>
+                <input type="text" id="inputKodeCek" class="form-control" placeholder="M2L-2026-XXXXX" required />
+              </div>
+              <div class="col-md-3">
+                <button type="submit" class="btn btn-green w-100 rounded-pill py-2">
+                  <i class="bi bi-search me-1"></i>Cari
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <div id="hasilCekStatus"></div>
+        </div>
+      </section>
+    </div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="py-4 text-center mt-auto">
+    <div class="container">
+      <p class="mb-0 fw-semibold">© 2026 MAN 2 Lamongan — Sistem Pengajuan Fasilitas Sekolah</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
